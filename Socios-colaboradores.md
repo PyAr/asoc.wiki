@@ -23,5 +23,3 @@ Vamos a revisar tu issue y en el mismo te vamos a contestar los pasos a seguir :
 
 ### Colaborando en eventos
 Siempre viene bien una mano en los eventos que organiza **Python Argentina**, como ser un `PyDay` o `PyConAr`, ya sea armando las credenciales, ayudando en controlar el tiempo de las charlas, guiando a la gente, sacando fotos, etc. En caso que quieras colaborar de esta forma, podes encontrar una lista de los próximos eventos que se van a realizar en la web de [`Python Argentina`](http://www.python.org.ar/) en la sección `Próximos Eventos`. Generalmente la descripción del evento tiene algún dato para contactarse con los organizadores y si esto no fuese así, podes enviar un mail a la lista de correo de **Python Argentina** mencionando que queres colaborar en `tal evento` y queres ser socio colaborador.
-
-### En tareas de infraestructura/devops (completar) 
