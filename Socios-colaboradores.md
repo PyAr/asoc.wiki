@@ -1,7 +1,7 @@
 # Socios colaboradores
 
 La categoría de socio colaborador comprende al grupo de socios de la **Asociación Civil Python Argentina** que: 
-- Tiene un costo de **$0** (no pagan).
+- La membresia tiene un costo de **$0** (no pagan con dinero).
 - Tienen voz en temas relacionados con la **Asociación Civil Python Argentina**.
 - Colaboran en proyectos de software libre relacionados con la **Asociación Civil Python Argentina** y con la web de **Python Argentina**. También comprende a quienes colaboran como voluntarios en eventos de **Python Argentina**.
 
